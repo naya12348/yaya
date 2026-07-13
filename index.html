@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naya Clarisaka Putri — Web Developer</title>
+
+<!-- Font dari Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- File CSS terpisah -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav class="nav-inner" aria-label="Navigasi utama">
+    <span class="nav-logo">~/naya<span class="dot">.</span>dev</span>
+    <a class="tab active" href="#beranda">Beranda.jsx</a>
+    <a class="tab" href="#tentang">Tentang.jsx</a>
+    <a class="tab" href="#keahlian">Keahlian.jsx</a>
+    <a class="tab" href="#proyek">Proyek.jsx</a>
+    <a class="tab" href="#kontak">Kontak.jsx</a>
+</nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="beranda" class="hero">
+    <div class="wrap">
+    <div class="editor-window reveal in">
+        <div class="editor-titlebar">
+        <span class="tb-dot red"></span>
+        <span class="tb-dot yellow"></span>
+        <span class="tb-dot green"></span>
+        <span class="tb-name">profil.js</span>
+        </div>
+        <div class="editor-body">
+        <p class="code-line"><span class="kw">const</span> developer <span class="kw">=</span> {</p>
+        <h1 class="hero-name">Naya Clarisaka Putri<span class="cursor"></span></h1>
+        <p class="code-line">&nbsp;&nbsp;role: <span class="str">"Web Developer"</span>,</p>
+        <p class="hero-tagline">Membangun pengalaman digital yang bermakna — fokus pada tujuan dan selalu berusaha melakukan yang terbaik di setiap baris kode.</p>
+        <div class="hero-cta">
+            <a href="#proyek" class="btn btn-primary">Lihat Karya →</a>
+            <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+        </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="tentang" class="pad">
+    <div class="wrap">
+    <div class="reveal">
+        <p class="sec-eyebrow">tentang-saya.md</p>
+        <h2 class="sec-title">Tentang Saya</h2>
+    </div>
+    <div class="about-grid reveal">
+        <div class="avatar" aria-hidden="true">NCP</div>
+        <div class="about-text">
+        <p>Saya Naya Clarisaka Putri, seorang Web Developer yang fokus pada tujuan dan selalu berusaha melakukan yang terbaik dalam setiap pekerjaan.</p>
+        <p>Saya percaya bahwa website yang baik bukan hanya soal tampilan, tapi juga soal pengalaman yang bermakna bagi setiap orang yang menggunakannya.</p>
+        <ul class="about-points">
+            <li>Fokus pada detail &amp; kualitas kode</li>
+            <li>Selalu belajar teknologi baru</li>
+            <li>Berorientasi pada tujuan &amp; hasil</li>
+        </ul>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="keahlian" class="pad">
+    <div class="wrap">
+    <div class="reveal">
+        <p class="sec-eyebrow">keahlian.json</p>
+        <h2 class="sec-title">Keahlian</h2>
+    </div>
+    <div class="skills-list reveal" id="skillsList">
+        <div class="skill-row">
+        <span class="skill-name">JavaScript</span>
+        <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+        <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-row">
+        <span class="skill-name">Python</span>
+        <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+        <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-row">
+        <span class="skill-name">HTML</span>
+        <div class="skill-bar"><div class="skill-fill" data-pct="95"></div></div>
+        <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-row">
+        <span class="skill-name">CSS</span>
+        <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+        <span class="skill-pct">90%</span>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="proyek" class="pad">
+    <div class="wrap">
+    <div class="reveal">
+        <p class="sec-eyebrow">proyek/</p>
+        <h2 class="sec-title">Proyek</h2>
+    </div>
+    <div class="proj-grid reveal">
+        <div class="card">
+        <span class="card-tag">Web · Portofolio</span>
+        <h3>Website Portofolio Pribadi</h3>
+        <p>Website portofolio pribadi yang menampilkan profil, keahlian, pengalaman, proyek, dan kontak dalam tampilan modern, responsif, serta mudah diakses untuk memperkenalkan diri secara profesional.</p>
+        <span class="card-link">Sedang dilihat sekarang ↗</span>
+        </div>
+        <div class="card placeholder">
+        <span class="card-tag">// TODO</span>
+        <h3>Proyek Berikutnya</h3>
+        <p>Ruang ini menunggu proyekmu selanjutnya. Tambahkan detail proyek baru di sini kapan saja.</p>
+        </div>
+        <div class="card placeholder">
+        <span class="card-tag">// TODO</span>
+        <h3>Proyek Berikutnya</h3>
+        <p>Terus berkarya — slot ini siap diisi begitu ada karya baru untuk ditampilkan.</p>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontak" class="pad">
+    <div class="wrap">
+    <div class="reveal">
+        <p class="sec-eyebrow">kontak.send()</p>
+        <h2 class="sec-title">Hubungi Saya</h2>
+    </div>
+    <div class="contact-grid reveal">
+        <form id="contactForm">
+        <div>
+            <label for="name">Nama</label>
+            <input id="name" name="name" type="text" required placeholder="Nama kamu">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="kamu@email.com">
+        </div>
+        <div>
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" required placeholder="Tulis pesanmu di sini..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Kirim Pesan</button>
+        <p class="form-note" id="formNote" role="status"></p>
+        </form>
+        <div class="contact-links">
+        <a class="clink" href="https://instagram.com/yanaya2802" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+            @yanaya2802
+        </a>
+        <a class="clink" href="#kontak">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 6 9-6"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
+            Kirim email lewat formulir
+        </a>
+        </div>
+    </div>
+    </div>
+</section>
+</main>
+
+<footer>
+<div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;width:100%;">
+    <span>© 2026 Naya Clarisaka Putri</span>
+    <span>// dibuat dengan fokus &amp; niat baik</span>
+</div>
+</footer>
+
+<!-- File JavaScript terpisah -->
+<script src="script.js"></script>
+</body>
+</html>
